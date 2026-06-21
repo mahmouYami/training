@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master Platform - Divine Rose</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+        
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="ki-particles"></div>
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <!-- صفحة الدخول بالخلفية والزرار -->
+    <div id="view-landing" class="page-container active-page">
+        <div class="landing-overlay">
+            <button class="btn-battle" onclick="switchView('view-home')">LINK TO BATTLE</button>
+        </div>
+    </div>
+
+    <!-- لوحة القيادة -->
+    <div id="view-home" class="page-container">
+        <div class="divine-halo">
+            <div class="halo-ring halo-1"></div>
+            <div class="halo-ring halo-2"></div>
+            <div class="halo-core"></div>
+        </div>
+        <h1 class="hero-title">MAHMOUD  MOSAAD</h1>
+        <p class="hero-subtitle">Ultra Instinct Edition</p>
+
+        <div class="dashboard-grid">
+            <div class="dash-card card-full" onclick="switchView('view-study')">
+                <div class="card-text">
+                    <h3 style="color: var(--rose-aura);">قاعدة بيانات المنهج</h3>
+                    <p>الملخص الشامل والمذكرات</p>
+                </div>
+                <div class="card-icon"><i class="fa-solid fa-book-journal-whills"></i></div>
+            </div>
+
+            <div class="dash-card c-1" onclick="startQuiz('midterm')">
+                <div class="card-icon"><i class="fa-solid fa-bolt-lightning"></i></div>
+                <div class="card-text">
+                    <h3>الميدتيرم</h3>
+                    <p>اختبار السرعة</p>
+                </div>
+            </div>
+
+            <div class="dash-card c-2" onclick="startQuiz('lastYear')">
+                <div class="card-icon"><i class="fa-solid fa-fire-flame-curved"></i></div>
+                <div class="card-text">
+                    <h3>العام الماضي</h3>
+                    <p>أسئلة سابقة</p>
+                </div>
+            </div>
+
+            <div class="dash-card c-3" onclick="startQuiz('general')">
+                <div class="card-icon"><i class="fa-solid fa-brain"></i></div>
+                <div class="card-text">
+                    <h3>بنك الكويز</h3>
+                    <p>تدريب مفتوح</p>
+                </div>
+            </div>
+
+            <div class="dash-card c-4" onclick="startComprehensiveQuiz()">
+                <div class="card-icon"><i class="fa-solid fa-infinity"></i></div>
+                <div class="card-text">
+                    <h3>الاختبار الشامل</h3>
+                    <p>المعركة الكاملة</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="view-study" class="page-container">
+        <div class="glass-container">
+            <div class="top-bar">
+                <div class="page-title">مستودع المحاضرات</div>
+                <button class="btn-close" onclick="switchView('view-home')"><i class="fa-solid fa-arrow-left"></i></button>
+            </div>
+
+            <div class="accordion-wrapper">
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة الأولى</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content">
+                        <h4 style="color: var(--rose-aura); margin-bottom: 6px;">عنصر رئيسي 1</h4>
+                        <ul style="padding-right: 15px;"><li>النقطة الأولى توضع هنا.</li><li>النقطة الثانية توضع هنا.</li></ul>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة الثانية</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة الثانية...</p></div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة الثالثة</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة الثالثة...</p></div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة الرابعة</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة الرابعة...</p></div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة الخامسة</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة الخامسة...</p></div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة السادسة</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة السادسة...</p></div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة السابعة</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة السابعة...</p></div>
+                </div>
+
+                <div class="accordion-item">
+                    <div class="accordion-header" onclick="toggleAccordion(this)">
+                        <span><i class="fa-solid fa-bookmark" style="margin-left: 8px; color: var(--text-muted);"></i> المحاضرة الثامنة</span>
+                        <i class="fa-solid fa-chevron-down accordion-icon"></i>
+                    </div>
+                    <div class="accordion-content"><p>محتوى المحاضرة الثامنة...</p></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="view-quiz" class="page-container">
+        <div class="glass-container">
+            <div class="top-bar">
+                <div class="page-title" id="quiz-title">جاري المعالجة...</div>
+                <button class="btn-close" onclick="switchView('view-home')"><i class="fa-solid fa-power-off"></i></button>
+            </div>
+
+            <div class="progress-track"><div class="progress-fill" id="progress-bar"></div></div>
+
+            <div class="stats-row">
+                <div class="s-green"><i class="fa-solid fa-check"></i> <span id="val-correct">0</span></div>
+                <div class="s-red"><i class="fa-solid fa-xmark"></i> <span id="val-wrong">0</span></div>
+                <div class="s-blue"><i class="fa-solid fa-crosshairs"></i> <span id="val-remain">0</span></div>
+            </div>
+
+            <div class="question-text" id="question-text"></div>
+            <div class="options-grid" id="options-container"></div>
+            <div class="explanation" id="explanation-box"></div>
+            
+            <button class="action-btn" id="btn-next" onclick="processNext()">تأكيد والانتقال</button>
+        </div>
+    </div>
+
+    <div id="view-score" class="page-container">
+        <div class="glass-container" style="text-align: center; padding: 35px 20px;">
+            <h2 style="font-size: 22px; font-weight: 900; margin-bottom: 25px;">تمت المهمة بنجاح</h2>
+            <div class="score-circle" id="score-circle">
+                <div class="score-value" id="score-value">0%</div>
+            </div>
+            <p style="color: var(--text-muted); font-size: 14px; font-weight: 800; margin-bottom: 25px;" id="score-fraction">0 / 0</p>
+            <button class="action-btn" style="display: block; background: rgba(255,255,255,0.05); color: #fff; border: 1px solid var(--border-glow); box-shadow: none;" onclick="switchView('view-home')">العودة للوحة القيادة</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+        <script src="script.js"></script>
+</body>
+</html>
